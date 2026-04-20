@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41ad42d377874ff4affa96a03e3c9d61, type: 3}
+  m_Name: Plant_turnip
+  m_EditorClassIdentifier: Assembly-CSharp::Data.PlantData
+  plantName: Turnip
+  nutritionalValue: 15
+  difficulty: 1
+  timeToHarvest: 15
+  timeToDie: 10
+  minWater: 12
+  maxWater: 32
+  speedConsumeWater: 1.2
+  sprite: {fileID: 21300000, guid: d902a63b509d046bcaa75ca23ced8ae7, type: 3}
+  prefab: {fileID: 2904333272476966102, guid: f4368c9ba50ecc6418595953091ffb20, type: 3}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41ad42d377874ff4affa96a03e3c9d61, type: 3}
+  m_Name: Plant_melon
+  m_EditorClassIdentifier: Assembly-CSharp::Data.PlantData
+  plantName: Melon
+  nutritionalValue: 40
+  difficulty: 3
+  timeToHarvest: 25
+  timeToDie: 15
+  minWater: 22
+  maxWater: 40
+  speedConsumeWater: 1.8
+  sprite: {fileID: 21300000, guid: f699bc9df9697418a8f0e69204627507, type: 3}
+  prefab: {fileID: 2904333272476966102, guid: 2dec666bf820e7341880fb7a4e21bcd7, type: 3}
